@@ -1,0 +1,25 @@
+
+   INFO  Running migrations.  
+
+  2026_02_25_131000_make_otp_columns_nullable_in_user_mails  5ms FAIL
+
+   RuntimeException 
+
+  Changing columns for table "user_mails" requires Doctrine DBAL. Please install the doctrine/dbal package.
+
+  at C:\wamp64\www\travel\vendor\laravel\framework\src\Illuminate\Database\Schema\Grammars\ChangeColumn.php:30
+     26Γûò      */
+     27Γûò     public static function compile($grammar, Blueprint $blueprint, Fluent $command, Connection $connection)
+     28Γûò     {
+     29Γûò         if (! $connection->isDoctrineAvailable()) {
+  Γ₧£  30Γûò             throw new RuntimeException(sprintf(
+     31Γûò                 'Changing columns for table "%s" requires Doctrine DBAL. Please install the doctrine/dbal package.',
+     32Γûò                 $blueprint->getTable()
+     33Γûò             ));
+     34Γûò         }
+
+  1   C:\wamp64\www\travel\vendor\laravel\framework\src\Illuminate\Database\Schema\Grammars\Grammar.php:86
+      Illuminate\Database\Schema\Grammars\ChangeColumn::compile(Object(Illuminate\Database\Schema\Grammars\MySqlGrammar), Object(Illuminate\Database\Schema\Blueprint), Object(Illuminate\Support\Fluent), Object(Illuminate\Database\MySqlConnection))
+
+  2   C:\wamp64\www\travel\vendor\laravel\framework\src\Illuminate\Database\Schema\Blueprint.php:135
+      Illuminate\Database\Schema\Grammars\Grammar::compileChange(Object(Illuminate\Database\Schema\Blueprint), Object(Illuminate\Support\Fluent), Object(Illuminate\Database\MySqlConnection))

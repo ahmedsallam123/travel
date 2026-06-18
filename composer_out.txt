@@ -1,0 +1,28 @@
+./composer.json has been updated
+Running composer update doctrine/dbal
+Loading composer repositories with package information
+Updating dependencies
+Lock file operations: 2 installs, 0 updates, 0 removals
+  - Locking doctrine/dbal (4.4.2)
+  - Locking doctrine/deprecations (1.1.6)
+Writing lock file
+Installing dependencies from lock file (including require-dev)
+Nothing to install, update or remove
+Package fruitcake/laravel-cors is abandoned, you should avoid using it. No replacement was suggested.
+Package laravelcollective/html is abandoned, you should avoid using it. Use spatie/laravel-html instead.
+Package yoeunes/toastr is abandoned, you should avoid using it. Use php-flasher/flasher-toastr-laravel instead.
+Generating optimized autoload files
+
+In ClassMapGenerator.php line 169:
+                             
+  realpath of C:/wamp64/www  
+  /travel/vendor/google/api  
+  client-services/src\Cloud  
+  VideoIntelligence\GoogleC  
+  loudVideointelligenceV1p1  
+  beta1FaceFrame.php failed  
+   to resolve, got false     
+                             
+
+require [--dev] [--dry-run] [--prefer-source] [--prefer-dist] [--prefer-install PREFER-INSTALL] [--fixed] [--no-suggest] [--no-progress] [--no-update] [--no-install] [--no-audit] [--audit-format AUDIT-FORMAT] [--update-no-dev] [-w|--update-with-dependencies] [-W|--update-with-all-dependencies] [--with-dependencies] [--with-all-dependencies] [--ignore-platform-req IGNORE-PLATFORM-REQ] [--ignore-platform-reqs] [--prefer-stable] [--prefer-lowest] [-m|--minimal-changes] [--sort-packages] [-o|--optimize-autoloader] [-a|--classmap-authoritative] [--apcu-autoloader] [--apcu-autoloader-prefix APCU-AUTOLOADER-PREFIX] [--] [<packages>...]
+
